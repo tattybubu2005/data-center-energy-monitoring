@@ -1,0 +1,20 @@
+.topbar{background:#092338;color:#c1d7e9;font-size:14px}.topbar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:2px;padding:6px 0}
+.topbar a,.topbar button{color:inherit;text-decoration:none;display:inline-block;background:none;padding:8px 10px;border:0;border-radius:6px}
+.topbar a:hover,.topbar a.on,.topbar button:hover:not(:disabled){background:#224760;color:white}
+.topbar form{margin-left:auto}.topbar button{color:#97dfcd}
+.panel{padding:8px 0 32px}.panel a{color:#0e6b65;text-decoration:none;font-weight:600}.panel a:hover{text-decoration:underline}
+.panel form,.panel .actions{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin:10px 0}
+.panel .actions form{margin:0}.panel input,.panel select{display:block;max-width:100%;font:inherit;padding:8px 9px;background:white;border:1px solid #c5d4df;border-radius:7px;color:#183548}
+.panel label{max-width:100%;font-size:14px;color:#415c70}.panel .main{background:#11675f;color:white;border-color:#11675f}.panel .main:hover{background:#084a44;color:white}
+.panel .danger{color:#a62d2d;border-color:#dfaca9}.panel .notice{background:#d9f2ea;color:#12594e;border-radius:9px;padding:14px;margin-top:12px;overflow-wrap:anywhere}
+.panel small,.panel p,.panel code{overflow-wrap:anywhere}.panel h2{margin-bottom:10px}.panel h3{margin:16px 0 8px}
+.panel td,.panel th{font-size:14px}.panel details{padding:10px 0}.panel summary{cursor:pointer;font-weight:600;color:#156860}
+.panel .pair,.panel .tiles{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}.panel .tiles{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:15px}
+.panel .row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.panel .track{margin:6px 0 14px;background:#edf2f6;border-radius:5px;height:10px;min-width:110px;overflow:hidden}
+.panel .track i{display:block;height:100%;background:#259e8a}.panel .track.blue i{background:#235c7d}.panel .track.gold i{background:#c0a054}
+.panel .wraptext{white-space:normal;text-align:left;min-width:140px;overflow-wrap:anywhere}.panel .login{max-width:450px;margin:6vh auto;padding:32px}
+.panel .login form,.panel .login label{display:block;white-space:normal;margin:14px 0}.login input,.login button{width:100%}
+.panel strong{font-size:clamp(17px,2vw,28px);overflow-wrap:anywhere}.panel label input,.panel select{margin-top:4px}.panel .warn{color:#8d4f08;font-weight:600}
+@media(max-width:830px){.panel .pair{display:block}.panel .tiles{grid-template-columns:1fr 1fr}.topbar a,.topbar button{padding:6px 7px;font-size:13px}}
+@media print{.topbar,.panel form,.panel .actions{display:none}}

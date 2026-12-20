@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+state/
+runs/
+results/
+*.sqlite*
+*.key
+*.vault
+*.env
+.env
+private/
+docs/
+incoming/

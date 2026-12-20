@@ -1,0 +1,15 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Энергомонитор ЦОД</title><style>/*STYLE*/</style></head>
+<body><header><div class="wrap flex"><div><h1>Энергомонитор ЦОД</h1><div id="source"></div></div>
+<div class="flex"><input type="file" accept=".csv" hidden id="file"><button id="upload">Загрузить CSV</button><button id="original">Исходные данные</button><button id="print">Печать</button></div></div></header>
+<main class="wrap">
+<p id="msg" role="alert" hidden></p>
+<div class="flex controls"><div class="flex"><label>С <input type="date" id="from"></label><label>по <input type="date" id="to"></label></div>
+<div class="flex"><button id="all">Весь период</button><button id="gap">Неполные сутки</button><button id="peak">Пик сигналов</button></div>
+<label>Порог PUE <input id="limit" type="number" min="1" step="any" value="1.65"></label></div>
+<div id="cards"></div><p id="info" aria-live="polite"></p>
+<nav class="flex"><button id="overview">Обзор</button><button id="events">Сигналы и пропуски</button><button id="eco">Экология данных</button><button id="log">Журнал импорта</button></nav>
+<div id="view"></div>
+<footer>Время указано в UTC. Интервал измерения — 15 минут. Порог служит для учебной диагностики.</footer></main>
+<script>const initial=/*DATA*/null;
+/*SCRIPT*/</script></body></html>
